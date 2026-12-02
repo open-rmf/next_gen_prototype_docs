@@ -34,7 +34,7 @@ ros2 launch rmf_layered_map_server_demo demo.launch.py use_rviz:=False
 
 This demo combines live laser observations from three moving Nav2 robots into the shared global `/map`, demonstrating per-source rasterization, free-space ray clearing, and TTL-based expiration.
 
-<video src="https://github.com/user-attachments/assets/42f35ede-cf89-485b-bcc3-e245ebe79941" controls width="100%"></video>
+<video src="https://raw.githubusercontent.com/open-rmf/next_gen_prototype_docs/media/media/layered_map_laser_observations.mp4" controls width="100%"></video>
 
 ![Three robot laser observations in the combined global map](https://raw.githubusercontent.com/open-rmf/next_gen_prototype/main/map_server/rmf_layered_map_server_demo/docs/images/nav2_observations.png)
 
@@ -76,7 +76,7 @@ Run only one scenario per ROS/Gazebo domain because both scenarios share the sam
    ros2 launch rmf_layered_map_server_demo replan_obstacle.launch.py
    ```
 
-<video src="https://github.com/user-attachments/assets/977162a2-1506-4473-a169-7156a47e06a7" controls width="100%"></video>
+<video src="https://raw.githubusercontent.com/open-rmf/next_gen_prototype_docs/media/media/layered_map_blocked_path_detour_a.mp4" controls width="100%"></video>
 
 2. Watch the expected sequence unfold in the global RViz window:
    1. **Initial Plans**: Two robots start with non-overlapping scan regions and separate goals; both initial green RMF plans appear on the static map alongside the robot poses, goals, and Nav2 paths.
@@ -92,7 +92,7 @@ Run only one scenario per ROS/Gazebo domain because both scenarios share the sam
      scenario:=warehouse
    ```
 
-<video src="https://github.com/user-attachments/assets/ee6c360b-a3c4-4e65-a396-4f2655a72e2d" controls width="100%"></video>
+<video src="https://raw.githubusercontent.com/open-rmf/next_gen_prototype_docs/media/media/layered_map_blocked_path_detour_b.mp4" controls width="100%"></video>
 
 2. Observe both robots detect the `15 m` barrier blocking their aisles, report `CODE_PATH_BLOCKED`, and execute newly generated detour trajectories.
 

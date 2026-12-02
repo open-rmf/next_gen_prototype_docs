@@ -4,7 +4,7 @@ orphan: true
 
 # Interactive Web Demonstration
 
-<video src="https://github.com/user-attachments/assets/d5793eee-515d-49a9-a92c-9926617b48ed" controls width="100%"></video>
+<video src="https://raw.githubusercontent.com/open-rmf/next_gen_prototype_docs/media/media/interactive_web_demo.mp4" controls width="100%"></video>
 
 Launch the fully standalone path server dashboard:
 
